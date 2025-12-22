@@ -9,20 +9,22 @@
 </head>
 <body>
     <div class="wrap">
-    <form action="">
+    <form action="" id="form">
         <h1>login</h1>
         <div class="input-box">
-            <input type="text" class="in" placeholder="Username">
+            <input type="text" class="in" placeholder="Username" id="username">
             <i class='bx  bxs-user'  style='color:#fff'></i> 
-            
+            <div class="error"></div>
         </div>
         <div class="input-box">
-            <input type="password" class="in" placeholder="Password">
-            <i class='bx  bxs-lock'  style='color:#fff'></i> 
+            <input type="password" class="in" placeholder="Password" id="password">
+            <i class='bx  bxs-lock'  style='color:#fff'></i>
+            <div class="error"></div> 
         </div>
         <div class="rem-for">
             <label for="rem"><input type="checkbox" name="rem">Remember me</label>
             <a href="#">Forgot password</a>
+            
         </div>
         <button type="submit" class="btn">login</button>
         <div class="newac">
@@ -30,5 +32,8 @@
         </div>
     </form>
     </div>
+    <script src="script.js" >
+        
+    </script>
 </body>
 </html>
